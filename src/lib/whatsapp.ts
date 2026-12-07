@@ -42,3 +42,6 @@ export const WA = {
   faq: whatsappLink("- dúvidas"),
   blog: whatsappLink("- blog"),
 };
+
+/** Checkout da área do cliente — destino dos botões de assinatura. */
+export const CHECKOUT_URL = "https://cliente.connectword.online/assinar?codigo=PROMO35";
