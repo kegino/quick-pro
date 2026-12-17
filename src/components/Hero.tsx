@@ -8,7 +8,7 @@ export function Hero() {
     <section className="relative isolate overflow-hidden pt-16">
       <img
         src={heroBg}
-        alt="Quick Pro — universo cinematográfico premium com filmes, séries e canais em 4K"
+        alt="Quick Pro em uso contínuo numa sala com duas TVs ligadas em 4K"
         width={1920}
         height={1080}
         decoding="async"
@@ -22,23 +22,23 @@ export function Hero() {
       <div className="container-page relative flex min-h-[calc(100vh-4rem)] flex-col items-center justify-center py-20 text-center sm:py-28">
         <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium text-muted-foreground backdrop-blur-md">
           <span className="size-2 rounded-full bg-whatsapp animate-pulse" aria-hidden="true" />
-          Servidores online — teste liberado agora
+          Servidores com redundância ativos
         </div>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-white mb-6 leading-tight">Quick Pro: Reprodutor Profissional de IPTV em Ultra HD 4K</h1>
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-white mb-6 leading-tight">Sinal firme o dia todo, sem queda no pico</h1>
 
         <p className="mt-6 max-w-2xl text-lg text-muted-foreground sm:text-xl">
-          Canais ao vivo, filmes, séries e futebol em qualidade máxima, direto na sua tela. Ativação em minutos, atendimento no WhatsApp e planos a partir de <strong className="text-foreground">R$35</strong>.
+          O Quick Pro foi dimensionado para quem deixa a TV ligada por horas: 30.000+ canais em 4K, 2 telas simultâneas e planos a partir de <strong className="text-foreground">R$35</strong>.
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
-          <WhatsAppButton keyword="Teste Grátis Quick Pro" label="Fazer Teste Grátis" variant="whatsapp" size="lg" />
-          <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Quick Pro" label="Assinar Agora" variant="primary" size="lg" />
+          <WhatsAppButton keyword="Teste Grátis Quick Pro" label="Testar 4h em uso real" variant="whatsapp" size="lg" />
+          <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Quick Pro" label="Quero o padrão Pro" variant="primary" size="lg" />
         </div>
 
         <div className="mt-8 flex flex-col items-center gap-2">
           <p className="text-sm text-muted-foreground">
-            Ativação imediata e suporte humano no <strong className="text-foreground">Quick Pro</strong>
+            Suporte prioritário e grade monitorada no <strong className="text-foreground">Quick Pro</strong>
           </p>
         </div>
       </div>

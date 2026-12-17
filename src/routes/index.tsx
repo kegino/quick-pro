@@ -11,23 +11,23 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { POSTS } from "@/content/posts";
 import heroBg from "@/assets/hero-bg.webp";
 
-const TITLE = "Quick Pro — IPTV Premium sem travar com 30.000+ canais em 4K";
+const TITLE = "Quick Pro — IPTV Estável para Uso Intensivo em 4K";
 const DESCRIPTION =
-  "Quick Pro: IPTV premium com 30.000+ canais, filmes, séries, futebol e esportes em 4K. Sem travamentos, ativação em minutos e suporte humano. Teste grátis pelo WhatsApp.";
+  "Quick Pro é a assinatura para quem usa IPTV o dia todo: servidores com redundância, 2 telas em 4K e suporte prioritário. Teste grátis de 4h.";
 
 const BENEFITS = [
-  { icon: Zap, title: "Sem travamentos", desc: "Rede H265 com CDN dedicada mantém o sinal estável até nos jogos de maior audiência." },
-  { icon: Tv, title: "30.000+ canais", desc: "Grade nacional e internacional atualizada todo dia, disponível em 4K, Full HD e HD." },
-  { icon: Film, title: "Filmes e séries", desc: "Centenas de títulos em lançamento, dublado e legendado, renovados semanalmente." },
-  { icon: Trophy, title: "Futebol e esportes", desc: "Brasileirão, Champions, UFC, F1 e todos os pay-per-view incluídos na assinatura." },
-  { icon: ShieldCheck, title: "Ativação segura", desc: "Pix, cartão ou boleto via gateway protegido — acesso liberado em minutos." },
-  { icon: Headphones, title: "Suporte humano", desc: "Time real no WhatsApp todos os dias para instalar, configurar e renovar." },
+  { icon: Zap, title: "Estabilidade de horário nobre", desc: "Capacidade reservada para os picos de audiência, quando o jogo decisivo junta todo mundo online." },
+  { icon: Tv, title: "Grade monitorada", desc: "Canais conferidos continuamente e substituídos na hora se alguma fonte sair do ar." },
+  { icon: Film, title: "Catálogo sob demanda sólido", desc: "Biblioteca de filmes e séries hospedada com redundância, para a maratona não parar no meio." },
+  { icon: Trophy, title: "Eventos sem queda", desc: "Final de campeonato, UFC e Fórmula 1 com rota de contingência automática se um servidor oscilar." },
+  { icon: ShieldCheck, title: "Conta protegida", desc: "Acesso vinculado aos seus aparelhos e renovação registrada, sem risco de perder o histórico." },
+  { icon: Headphones, title: "Suporte prioritário", desc: "Quem assina o Pro entra na frente da fila do WhatsApp e fala com técnico, não com robô." },
 ];
 
 const STEPS = [
-  { n: "01", title: "Escolha seu plano", desc: "Decida entre os planos mensal, trimestral, semestral ou anual do Quick Pro." },
-  { n: "02", title: "Confirme no WhatsApp", desc: "Envie o comprovante pelo atendimento e receba a ativação quase imediata." },
-  { n: "03", title: "Instale e aproveite", desc: "Adicione a lista no player do seu aparelho e comece a assistir em 4K." },
+  { n: "01", title: "Defina o período", desc: "Uso intenso pede prazo longo: o anual trava o preço e evita renovação todo mês." },
+  { n: "02", title: "Ativação acompanhada", desc: "Configuramos suas 2 telas com você e testamos os canais principais antes de encerrar." },
+  { n: "03", title: "Uso contínuo", desc: "Aviso antes do vencimento e renovação sem trocar login, favoritos ou aparelhos." },
 ];
 
 export const Route = createFileRoute("/")({
@@ -112,9 +112,9 @@ function Index() {
       <section className="py-20 sm:py-28">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Por que Quick Pro"
-            title={<>A experiência IPTV que <span className="gradient-text">você merece</span></>}
-            description="Infraestrutura própria, catálogo completo e atendimento de verdade. Teste antes de acreditar."
+            eyebrow="Padrão profissional"
+            title={<>Para quem não aceita <span className="gradient-text">queda de sinal</span></>}
+            description="Redundância de servidores, grade monitorada e suporte prioritário: estrutura pensada para uso pesado, todos os dias."
           />
           <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {BENEFITS.map(({ icon: Icon, title, desc }) => (
@@ -134,16 +134,16 @@ function Index() {
       <section id="planos" className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Planos Quick Pro"
-            title="Planos honestos, sem letras miúdas"
-            description="O mesmo catálogo premium em todos os planos — a diferença é só a duração e quanto você economiza."
+            eyebrow="Assinatura Pro"
+            title="Invista no período que compensa"
+            description="R$35 no mensal para conhecer, R$300 no anual para esquecer a renovação: 2 telas e 4K em qualquer escolha."
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => <PlanCard key={p.id} plan={p} />)}
           </div>
           <div className="mt-10 text-center">
             <Link to="/planos" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
-              Ver detalhes completos dos planos <ArrowRight className="size-4" aria-hidden="true" />
+              Analisar os períodos Pro <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -153,8 +153,8 @@ function Index() {
       <section className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Como funciona"
-            title="Ativação em 3 passos simples"
+            eyebrow="Implantação assistida"
+            title="Entrada profissional em três etapas"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {STEPS.map((s) => (
@@ -176,14 +176,14 @@ function Index() {
             <div className="relative">
               <Sparkles className="mx-auto size-8 text-accent" aria-hidden="true" />
               <h2 className="mt-4 font-display text-3xl font-bold sm:text-5xl">
-                Comece agora com <span className="gradient-text">teste grátis</span>
+                Valide a estabilidade com <span className="gradient-text">4h grátis</span>
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-                Experimente o Quick Pro sem custo e confirme por você mesmo a imagem em 4K que não trava.
+                Use o teste justamente no horário de pico, com as 2 telas ligadas, e meça a constância do sinal.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <WhatsAppButton keyword="Teste Grátis Quick Pro" label="Quero Testar Grátis" variant="whatsapp" size="lg" />
-                <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Quick Pro" label="Assinar Agora" variant="primary" size="lg" />
+                <WhatsAppButton keyword="Teste Grátis Quick Pro" label="Testar em horário de pico" variant="whatsapp" size="lg" />
+                <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Quick Pro" label="Assinar o Quick Pro" variant="primary" size="lg" />
               </div>
             </div>
           </div>
@@ -194,15 +194,15 @@ function Index() {
       <section className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Perguntas frequentes"
-            title="Tudo o que você precisa saber sobre Quick Pro"
+            eyebrow="Dúvidas de uso intenso"
+            title="Perguntas de quem usa todo dia"
           />
           <div className="mt-14">
             <FaqAccordion items={HOME_FAQ} />
             <p className="mt-8 text-center text-sm text-muted-foreground">
-              Não encontrou sua dúvida?{" "}
-              <Link to="/faq" className="text-primary hover:underline">Veja todas as perguntas</Link> ou{" "}
-              <Link to="/contato" className="text-primary hover:underline">fale conosco</Link>.
+              Precisa de uma resposta técnica?{" "}
+              <Link to="/faq" className="text-primary hover:underline">Consulte o FAQ Pro</Link> ou{" "}
+              <Link to="/contato" className="text-primary hover:underline">fale com um técnico</Link>.
             </p>
           </div>
         </div>

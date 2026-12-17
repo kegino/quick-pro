@@ -14,24 +14,24 @@ export interface Plan {
 }
 
 export const PLAN_FEATURES = [
-  "30.000+ Canais ao vivo",
-  "Filmes e Séries atualizados",
-  "Qualidade 4K, Full HD, HD, SD",
-  "2 telas simultâneas",
-  "Futebol e Esportes ao vivo",
-  "Desenhos e Kids",
-  "Categoria Adulto (+18)",
-  "Conteúdos Legendados e Dublados",
-  "Servidores H265 sem travamentos",
-  "Compatível M3U, MAG, HLS, MPEGTS, RTMP",
-  "Suporte humano no WhatsApp",
+  "30.000+ canais monitorados",
+  "Catálogo com hospedagem redundante",
+  "4K estável nas 2 telas",
+  "2 telas simultâneas garantidas",
+  "Eventos ao vivo com contingência",
+  "Grade infantil completa",
+  "Categoria +18 com bloqueio",
+  "Opções dubladas e legendadas",
+  "Servidores H265 com redundância",
+  "Compatível com os players principais",
+  "Suporte prioritário no WhatsApp",
 ];
 
 export const PLANS: Plan[] = [
-  { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso", keyword: "Plano Mensal Quick Pro" },
-  { id: "trimestral", name: "Trimestral", price: "R$100", period: "3 meses de acesso", keyword: "Plano Trimestral Quick Pro" },
-  { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso", keyword: "Plano Semestral Quick Pro" },
-  { id: "anual", name: "Anual", price: "R$300", period: "12 meses de acesso", keyword: "Plano Anual Quick Pro", featured: true, badge: "Mais escolhido" },
+  { id: "mensal", name: "Mensal", price: "R$35", period: "30 dias de uso profissional", keyword: "Plano Mensal Quick Pro" },
+  { id: "trimestral", name: "Trimestral", price: "R$100", period: "90 dias de uso profissional", keyword: "Plano Trimestral Quick Pro" },
+  { id: "semestral", name: "Semestral", price: "R$170", period: "180 dias de uso profissional", keyword: "Plano Semestral Quick Pro" },
+  { id: "anual", name: "Anual", price: "R$300", period: "1 ano de uso profissional", keyword: "Plano Anual Quick Pro", featured: true, badge: "Recomendado para uso intenso" },
 ];
 
 export function PlanCard({ plan }: { plan: Plan }) {
@@ -70,12 +70,12 @@ export function PlanCard({ plan }: { plan: Plan }) {
         <WhatsAppButton
           href={CHECKOUT_URL}
           keyword={plan.keyword}
-          label="Assinar Agora"
+          label="Contratar este período"
           variant={plan.featured ? "primary" : "whatsapp"}
         />
         <WhatsAppButton
           keyword={`Teste ${plan.name} Quick Pro`}
-          label="Fazer Teste Grátis"
+          label="Validar com teste grátis"
           variant="ghost"
           size="sm"
         />
