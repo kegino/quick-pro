@@ -5,47 +5,41 @@ export interface FaqItem {
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    q: "O que é o Lotus IPTV e como funciona?",
-    a: "Lotus IPTV é uma assinatura de IPTV premium que transmite mais de 30.000 canais ao vivo, filmes e séries em 4K, Full HD e HD direto pela internet. O acesso chega por WhatsApp: você instala o aplicativo no seu aparelho, importa a lista enviada e assiste em minutos.",
+    "q": "Qual a diferença do Quick Pro para players comuns?",
+    "a": "O Quick Pro foi estruturado para quem busca recursos avançados: suporte a H265, múltiplos protocolos (M3U, MAG, HLS, MPEGTS e RTMP), guia EPG completo e controle de categorias."
   },
   {
-    q: "O Lotus IPTV trava ou tem buffering?",
-    a: "Não. A transmissão roda em servidores H265 de alta performance com CDN dedicada no Brasil, o que mantém a imagem fluida mesmo nos horários de maior audiência, como clássicos de futebol.",
+    "q": "Posso fazer um teste grátis de 4 horas no Quick Pro?",
+    "a": "Sim. Enviamos um acesso temporário de 4 horas pelo WhatsApp, sem exigir cartão, para você validar qualidade 4K, áudio dublado/legendado e estabilidade."
   },
   {
-    q: "Em quais aparelhos o Lotus IPTV funciona?",
-    a: "Compatível com Smart TV (Samsung, LG, Roku e Android TV), TV Box, Fire Stick, celulares Android e iPhone, computadores e receptores MAG. Aceita listas M3U e os protocolos HLS, MPEGTS e RTMP.",
+    "q": "O Quick Pro é compatível com Smart TV, TV Box e receptor MAG?",
+    "a": "Sim. Além de Smart TVs Samsung, LG e Android TV, o Quick Pro atende Fire TV Stick, TV Box, dispositivos móveis e receptores com suporte a portal MAG."
   },
   {
-    q: "Posso testar o Lotus IPTV antes de assinar?",
-    a: "Pode. O teste grátis libera o catálogo completo para você validar estabilidade, qualidade 4K e variedade de canais antes de fechar qualquer plano — basta pedir pelo WhatsApp.",
+    "q": "Como configurar a lista no Quick Pro depois da compra?",
+    "a": "Logo após a confirmação do pagamento você recebe as credenciais e o passo a passo exato no WhatsApp para inserir a URL ou código Xtream em poucos minutos."
   },
   {
-    q: "Como faço para pagar e ativar meu plano?",
-    a: "Todo o processo acontece no WhatsApp: você escolhe o plano, paga por Pix, cartão ou boleto através do link oficial e recebe o acesso ativado em poucos minutos, junto com o passo a passo de instalação.",
+    "q": "Consigo bloquear canais adultos ou organizar favoritos no Quick Pro?",
+    "a": "Sim, o player permite definir senha parental para categorias +18 e fixar seus canais e filmes preferidos no topo da grade."
   },
   {
-    q: "O Lotus IPTV oferece suporte após a compra?",
-    a: "Sim. Atendimento humano todos os dias pelo WhatsApp, cobrindo instalação do player, configuração da lista, ajustes de qualidade e dúvidas sobre a renovação do seu acesso.",
-  },
+    "q": "Como funciona o suporte técnico do Quick Pro?",
+    "a": "Atendimento humano todos os dias via WhatsApp para tirar dúvidas de rede, buffer, troca de aparelho e renovação de acesso."
+  }
 ];
 
 export const FULL_FAQ: FaqItem[] = [
   ...HOME_FAQ,
+  ...[
   {
-    q: "Quantos dispositivos posso usar ao mesmo tempo?",
-    a: "Cada plano Lotus IPTV acompanha uma conexão simultânea. Caso precise de mais telas, é possível adicionar pontos extras pelo mesmo WhatsApp do atendimento.",
+    "q": "Posso instalar o Quick Pro em mais de um aparelho?",
+    "a": "Você pode instalar nos seus aparelhos e usar em até 2 telas simultâneas incluídas nos planos promocionais."
   },
   {
-    q: "Preciso de internet rápida para usar Lotus IPTV?",
-    a: "O mínimo recomendado é 15 Mbps para conteúdo em HD e 30 Mbps para 4K. Conexão via cabo Ethernet oferece a experiência mais estável, mas o Wi-Fi 5 GHz também funciona bem.",
-  },
-  {
-    q: "O Lotus IPTV é legal?",
-    a: "O Lotus IPTV é um serviço de distribuição de listas de acesso, e cabe ao cliente utilizar o conteúdo de acordo com a legislação vigente no país.",
-  },
-  {
-    q: "Como renovar meu plano Lotus IPTV?",
-    a: "Chame no WhatsApp alguns dias antes do vencimento. A renovação é imediata e mantém todas as suas configurações, favoritos e organização de canais.",
-  },
+    "q": "Qual internet é recomendada para rodar 4K no Quick Pro?",
+    "a": "Recomendamos a partir de 30 Mbps estáveis para transmissões 4K em H265 e 15 Mbps para Full HD/HD."
+  }
+]
 ];
