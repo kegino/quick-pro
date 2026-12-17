@@ -29,6 +29,7 @@ const sizes = {
 };
 
 export function WhatsAppButton({
+  href,
   keyword = "Quick Pro",
   label,
   variant = "primary",
